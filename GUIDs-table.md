@@ -149,7 +149,7 @@ NetHood                  |C:\\&#x200B;Users\\&#x200B;\<user\>\\&#x200B;AppData\\
 Pictures                 |C:\\&#x200B;Users\\&#x200B;\<user\>\\&#x200B;Pictures                                                                                                                      
 PrintHood                |C:\\&#x200B;Users\\&#x200B;\<user\>\\&#x200B;AppData\\&#x200B;Roaming\\&#x200B;Microsoft\\&#x200B;Windows\\&#x200B;Printer Shortcuts                                       
 PrintHood                |C:\\&#x200B;Users\\&#x200B;\<user\>\\&#x200B;AppData\\&#x200B;Microsoft\\&#x200B;Windows\\&#x200B;Printer Shortcuts                                                        
-Profile                  |C:\\&#x200B;\<user\>                                                                                                                                                       
+Profile                  |C:\\&#x200B;Users\\<user\>                                                                                                                                                       
 ProgramData              |C:\\&#x200B;ProgramData                                                                                                                                                    
 ProgramFiles             |C:\\&#x200B;Program Files                                                                                                                                                  
 ProgramFilesCommon       |C:\\&#x200B;Program Files\\&#x200B;Common Files                                                                                                                            
@@ -171,7 +171,7 @@ QuickLaunch              |C:\\&#x200B;Users\\&#x200B;\<user\>\\&#x200B;AppData\\
 Recent                   |C:\\&#x200B;Users\\&#x200B;\<user\>\\&#x200B;AppData\\&#x200B;Roaming\\&#x200B;Microsoft\\&#x200B;Windows\\&#x200B;Recent\\&#x200B;                                        
 Recent                   |C:\\&#x200B;Users\\&#x200B;\<user\>\\&#x200B;AppData\\&#x200B;Microsoft\\&#x200B;Windows\\&#x200B;Recent                                                                   
 Resources                |C:\\&#x200B;Windows\\&#x200B;Resources                                                                                                                                     
-Roaming                  |C:\\&#x200B;Users\\&#x200B;\<user\>\\&#x200B;AppData (C:\\&#x200B;Users\\&#x200B;\<user\>\\&#x200B;AppData\\&#x200B;Roaming)                                               
+Roaming                  |C:\\&#x200B;Users\\&#x200B;\<user\>\\&#x200B;AppData      
 SampleMusic              |C:\\&#x200B;Users\\&#x200B;Public\\&#x200B;Music\\&#x200B;Sample Music                                                                                                     
 SamplePictures           |C:\\&#x200B;Users\\&#x200B;Public\\&#x200B;Pictures\\&#x200B;Sample Pictures                                                                                               
 SampleVideos             |C:\\&#x200B;Users\\&#x200B;Public\\&#x200B;Videos\\&#x200B;Sample Videos                                                                                                   
